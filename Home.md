@@ -1,1 +1,1 @@
-[Click here to 'yueyinqiu.github.io'.](yueyinqiu.github.io)
+[Click here to 'yueyinqiu.github.io'.](//yueyinqiu.github.io)
