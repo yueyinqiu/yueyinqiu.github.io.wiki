@@ -1,4 +1,4 @@
-- [简易推箱子](//www.coolapk.com/game/cc.trv.pxsokoban)
-- [NWorldPermissions](//github.com/yueyinqiu/NWorldPermissions/wiki)
-- [ZhouyiFramework](//www.nuget.org/packages/ZhouyiFramework/)
-- [ProjBobcat](//github.com/Corona-Studio/ProjBobcat)
+- [简易推箱子](//www.coolapk.com/game/cc.trv.pxsokoban) - A sokoban game.
+- [ProjBobcat](//github.com/Corona-Studio/ProjBobcat) - A Minecraft launcher core in C#.
+- [NWorldPermissions](//github.com/yueyinqiu/NWorldPermissions/wiki) - A bukkit plugin that provides a strange power stopping players being teleported to a world.
+- [ZhouyiFramework](//www.nuget.org/packages/ZhouyiFramework/) - A C# library about I Ching.
