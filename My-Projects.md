@@ -1,3 +1,3 @@
-- 简易推箱子
-- NWorldPermissions
-- ZhouyiFramework
+- [简易推箱子](//www.coolapk.com/game/cc.trv.pxsokoban)
+- [NWorldPermissions](//github.com/yueyinqiu/NWorldPermissions/wiki)
+- [ZhouyiFramework](//www.nuget.org/packages/ZhouyiFramework/)
