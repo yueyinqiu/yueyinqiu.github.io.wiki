@@ -1,0 +1,2 @@
+- [https://afdian.net/@yueyinqiu5990](https://afdian.net/@yueyinqiu5990)
+- [https://www.patreon.com/yueyinqiu](https://www.patreon.com/yueyinqiu)
