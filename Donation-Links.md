@@ -1,2 +1,2 @@
-- [afdian.net/@yueyinqiu5990](//afdian.net/@yueyinqiu5990)
-- [www.patreon.com/yueyinqiu](//www.patreon.com/yueyinqiu)
+- [afdian.net/@yueyinqiu5990](https://afdian.net/@yueyinqiu5990)
+- [www.buymeacoffee.com/yueyinqiu](https://www.buymeacoffee.com/yueyinqiu)
