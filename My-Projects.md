@@ -1,5 +1,5 @@
-- [简易推箱子](//www.coolapk.com/game/cc.trv.pxsokoban) - A sokoban game.
-- [ProjBobcat](//github.com/Corona-Studio/ProjBobcat) - A Minecraft launcher core in C#.
-- [NBookStorage](//github.com/yueyinqiu/NBookStorage/wiki) - Save your books and edit the meta of them by this bukkit plugin.
-- [NWorldPermissions](//github.com/yueyinqiu/NWorldPermissions/wiki) - A bukkit plugin that provides a strange power stopping players being teleported to a world.
-- [ZhouyiFramework](//www.nuget.org/packages/ZhouyiFramework/) - A C# library about I Ching.
+- [Compass](https://github.com/yueyinqiu/Compass)
+- [NWorldPermissions](https://github.com/yueyinqiu/NWorldPermissions/wiki) - A bukkit plugin that provides a strange power stopping players being teleported to a world.
+- [ProjBobcat](https://github.com/Corona-Studio/ProjBobcat) - A Minecraft launcher core in C#.
+- [YiJingFramework](https://www.nuget.org/profiles/YiJingFramework) - A C# library (group) about Yi Jing.
+- [简易推箱子](https://www.coolapk.com/game/cc.trv.pxsokoban) - A sokoban game.
