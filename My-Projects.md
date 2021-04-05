@@ -1,4 +1,4 @@
-- [Compass](https://github.com/yueyinqiu/Compass)
+- [Compass](https://github.com/yueyinqiu/Compass) - A simple compass app allows custom skins.
 - [NWorldPermissions](https://github.com/yueyinqiu/NWorldPermissions/wiki) - A bukkit plugin that provides a strange power stopping players being teleported to a world.
 - [ProjBobcat](https://github.com/Corona-Studio/ProjBobcat) - A Minecraft launcher core in C#.
 - [YiJingFramework](https://www.nuget.org/profiles/YiJingFramework) - A C# library (group) about Yi Jing.
